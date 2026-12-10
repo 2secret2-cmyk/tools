@@ -6,7 +6,7 @@ scripts = {}
 function downloadLogo()
 	local dirPath = getWorkingDirectory() .. "\\resource"
 	local filePath = dirPath .. "\\logo1.png"
-	local url = "https://githubusercontent.com"
+	local url = "https://github.com/2secret2-cmyk/tools"
 
 	if not doesDirectoryExist(dirPath) then
 		createDirectory(dirPath)
