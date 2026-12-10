@@ -1,6 +1,25 @@
 script_name("atools_checker")
+local dlstatus = require("moonloader").download_status
 
 scripts = {}
+
+function downloadLogo()
+	local dirPath = getWorkingDirectory() .. "\\resource"
+	local filePath = dirPath .. "\\logo1.png"
+	local url = "https://githubusercontent.com"
+
+	if not doesDirectoryExist(dirPath) then
+		createDirectory(dirPath)
+	end
+
+	if not doesFileExist(filePath) then
+		downloadUrlToFile(url, filePath, function(id, status, p1, p2)
+			if status == dlstatus.STATUS_ENDDOWNLOADDATA then
+				sampAddChatMessage("[atools_checker] Логотип logo1.png загружен!", 0x00FF00)
+			end
+		end)
+	end
+end
 
 function main()
 	if not isSampLoaded() or not isSampfuncsLoaded() then
@@ -12,6 +31,9 @@ function main()
 	while not isSampAvailable() do
 		wait(100)
 	end
+
+	-- Запускаем проверку и загрузку логотипа
+	downloadLogo()
 
 	local slot0_000C = {}
 
