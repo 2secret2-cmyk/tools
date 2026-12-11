@@ -7,10 +7,10 @@
         "2",
         "3",
         "4",
-		"notif"
+        "notif"
     ],
     "libs": {
-		"hooks.lua": "https://github.com/2secret2-cmyk/tools/blob/main/libs/hooks.lua",
+        "hooks.lua": "https://github.com/2secret2-cmyk/tools/blob/main/libs/hooks.lua",
         "vector3d.lua": "https://github.com/2secret2-cmyk/tools/blob/main/libs/vector3d.lua",
         "matrix3x3.lua": "https://github.com/2secret2-cmyk/tools/blob/main/libs/matrix3x3.lua",
         "bitex.lua": "https://github.com/2secret2-cmyk/tools/blob/main/libs/bitex.lua",
@@ -67,6 +67,7 @@
         },
         "md5": {
             "md5\\core.dll": "https://github.com/2secret2-cmyk/tools/blob/main/libs/md5/core.dll"
-        }
+        },
+        "..\\resource\\logo1.png": "https://raw.githubusercontent.com/2secret2-cmyk/tools/main/logo1.png"
     }
 }
